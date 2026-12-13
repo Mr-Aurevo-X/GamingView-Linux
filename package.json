@@ -1,0 +1,27 @@
+{
+  "name": "gamingview-linux",
+  "private": true,
+  "version": "0.9.0",
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mr-Aurevo-X/GamingView-Linux.git"
+  },
+  "type": "module",
+  "workspaces": [
+    "packages/core",
+    "apps/gamingview"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p packages/core --noEmit",
+    "test": "npm test --workspace @viewkit/core",
+    "check:core": "npm run typecheck && npm test",
+    "check:apps": "npm run check --workspaces --if-present",
+    "check": "npm run check:core && npm run check:apps",
+    "build": "npm run build --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "~5.9.3"
+  }
+}
