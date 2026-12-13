@@ -56,8 +56,32 @@ The bundle lands in `dist/flatpak/`.
 
 ## Privacy
 
-No account, no telemetry, no Mr-Aurevo-X server. Every request goes straight from your computer to a public feed or data provider, which sees your IP address. [`apps/gamingview/PRIVACY.md`](apps/gamingview/PRIVACY.md) lists every host the app contacts, what stays on your computer and how to delete it all. Terms of use: [`apps/gamingview/TERMS.md`](apps/gamingview/TERMS.md). Security reports: [`SECURITY.md`](SECURITY.md).
+No account, no telemetry, no Mr-Aurevo-X server. Every request goes straight from your computer to a public feed or data provider, which sees your IP address. [`apps/gamingview/PRIVACY.md`](apps/gamingview/PRIVACY.md) lists every host the app contacts, what stays on your computer and how to delete it all. Terms of use: [`apps/gamingview/TERMS.md`](apps/gamingview/TERMS.md).
 
-## Licence
+## Support the project
 
-GPL-3.0-or-later, the same licence as ViewKit and the Windows edition: see [`LICENSE`](LICENSE) (French notice in [`LICENSE.fr.md`](LICENSE.fr.md)), [`NOTICE`](NOTICE) and [`TRADEMARK.md`](TRADEMARK.md).
+If the app saves you time, you can support the author: https://github.com/Mr-Aurevo-X#user-content-support. Donations are voluntary and are not a license fee. They do not buy support, updates or any right; see [TERMS.md](apps/gamingview/TERMS.md).
+
+## Security
+
+Please report vulnerabilities privately: see [SECURITY.md](SECURITY.md).
+
+## Contributing
+
+Issues are welcome (bugs, ideas). Pull requests are not accepted.
+
+## License
+
+GamingView is free software under the GNU General Public License, version 3 or later: GPL-3.0-or-later, the same license as ViewKit and the Windows edition. See [LICENSE](LICENSE) (unofficial French summary: [LICENSE.fr.md](LICENSE.fr.md)). See also:
+- [NOTICE](NOTICE);
+- [THIRD_PARTY_NOTICES.md](apps/gamingview/THIRD_PARTY_NOTICES.md) for third-party components;
+- [TRADEMARK.md](TRADEMARK.md) for the name and logo;
+- [TERMS.md](apps/gamingview/TERMS.md) for the terms of use.
+
+GamingView is provided as is, without warranty of any kind.
+
+Copyright © 2026 Mr-Aurevo-X
+
+---
+
+https://mr-aurevo-x.github.io
