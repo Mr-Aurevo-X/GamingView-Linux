@@ -19,7 +19,8 @@ Thumbs.db
 *.aab
 key.properties
 keystore.properties
-apps/*/src-tauri/gen/android/gradle/wrapper/gradle-wrapper.jar
+# The Android project stays in the Android tree: never copied into the Linux edition
+apps/*/src-tauri/gen/android/
 
 # Agent instructions: kept locally, not published
 AGENTS.md
