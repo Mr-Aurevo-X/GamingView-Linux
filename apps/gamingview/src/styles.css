@@ -467,6 +467,7 @@ html[data-platform="linux"] .void-frame { border-radius: 0; }
 .titlebar-drag strong { font-weight: 600; color: #fff; }
 :root[data-theme="clair"] .titlebar-drag strong,
 :root[data-theme="journal"] .titlebar-drag strong { color: var(--ink); }
+.titlebar-version { font-size: 0.74rem; font-weight: 500; color: var(--ink-soft); }
 .titlebar-sep, .titlebar-view { color: var(--ink-soft); }
 .titlebar-view { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .titlebar-controls { display: flex; }

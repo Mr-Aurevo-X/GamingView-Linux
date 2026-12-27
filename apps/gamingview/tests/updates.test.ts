@@ -65,3 +65,9 @@ test("le réglage de fréquence est relu proprement", () => {
   assert.equal(everyMs("start"), null);
   assert.equal(everyMs("6"), 6 * 60 * 60 * 1000);
 });
+
+test("la barre de titre : nom puis version, sans MX ni Mr-Aurevo-X", () => {
+  const bar = readFileSync("src/components/title-bar.tsx", "utf8").replace(/^\/(\*\*[\s\S]*?\*\/|\/.*(\r?\n\/\/.*)*)/, "");
+  assert.match(bar, /<strong>GamingView<\/strong>\s*<span className="titlebar-version">\{APP_VERSION\}<\/span>/);
+  assert.doesNotMatch(bar, /Mr-Aurevo-X|\bMX\b/);
+});
