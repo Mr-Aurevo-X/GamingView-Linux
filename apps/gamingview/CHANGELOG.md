@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.2
+
+- **Linux** : la recherche de mise à jour continue de marcher après le passage du dépôt de `Mr-Aurevo-X` à `MrAurevo`.
+- **Linux** : la barre de titre affiche le nom de l'app et sa version. L'auteur s'affiche « Mr-Aurevo ».
+
 ## 0.9.1
 
 - **Linux** : la barre des tâches (KDE Plasma et autres) rattache maintenant la fenêtre à l'icône de l'app. La classe de la fenêtre (app ID Wayland, WM_CLASS X11) est désormais `org.mraurevox.GamingView`, l'ID du Flatpak, et le fichier `.desktop` déclare le même `StartupWMClass`. Windows et Android ne changent pas.
