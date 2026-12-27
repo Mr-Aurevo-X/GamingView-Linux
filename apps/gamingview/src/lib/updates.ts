@@ -10,7 +10,10 @@ import { checksUpdatesByDefault, releasesRepo } from "@viewkit/core";
 // (sous Linux, la vérification est opt-in et le bouton n'ouvre que la page de release).
 const REPO = releasesRepo("Mr-Aurevo-X", "GamingView");
 const RELEASES_REPO = `https://github.com/${REPO}`;
-const DOWNLOAD_PATH = new RegExp(`^/${REPO}/releases/download/(v?\\d+\\.\\d+\\.\\d+)/[^/]+$`);
+// The repositories are moving from Mr-Aurevo-X to MrAurevo: both owners are accepted, by exact name
+// in any case. The page opened keeps the address above, which GitHub redirects.
+const OWNERS = ["mr-aurevo-x", "mraurevo"];
+const DOWNLOAD_PATH = new RegExp(`^/([^/]+)/${REPO.split("/")[1]}/releases/download/(v?\\d+\\.\\d+\\.\\d+)/[^/]+$`);
 export const RELEASES_PAGE = `${RELEASES_REPO}/releases/latest`;
 
 export type UpdateManifest = {
@@ -73,8 +76,8 @@ export function releasePageUrl(downloadUrl: string | null): string {
   }
   // Seul le dépôt de releases de GamingView est accepté, avec un tag de version simple.
   const match = url.pathname.match(DOWNLOAD_PATH);
-  if (url.protocol === "https:" && url.hostname === "github.com" && match) {
-    return `${RELEASES_REPO}/releases/tag/${match[1]}`;
+  if (url.protocol === "https:" && url.host === "github.com" && match && OWNERS.includes(match[1].toLowerCase())) {
+    return `${RELEASES_REPO}/releases/tag/${match[2]}`;
   }
   return RELEASES_PAGE;
 }
