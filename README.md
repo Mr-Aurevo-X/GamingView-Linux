@@ -8,6 +8,10 @@ The Linux edition of **GamingView**, a Mr-Aurevo-X "View" app: a local news read
 
 This repository holds the Linux code and its releases: the app (`apps/gamingview`), the shared ViewKit core it needs (`packages/core`, `crates/viewkit-platform`) and the Flatpak packaging. The source of all three View apps, with Windows and Android, is [Mr-Aurevo-X/ViewKit](https://github.com/Mr-Aurevo-X/ViewKit).
 
+![GamingView: journal page](docs/screenshots/gamingview.png)
+
+*Journal page. Example screenshot: public headlines from the day it was taken, no personal data.*
+
 ## Features
 
 A journal of games, AI, computing and the industry that makes them. Despite its name, it covers tech at large as much as video games.
