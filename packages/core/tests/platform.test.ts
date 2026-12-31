@@ -44,9 +44,9 @@ test("sous Linux la vérification est opt-in", () => {
 });
 
 test("chaque plateforme lit son propre dépôt de releases", () => {
-  assert.equal(releasesRepo("Mr-Aurevo-X", "PluriView", "windows"), "Mr-Aurevo-X/PluriView-Releases");
-  assert.equal(releasesRepo("Mr-Aurevo-X", "PluriView", "linux"), "Mr-Aurevo-X/PluriView-Linux");
-  assert.equal(releasesRepo("Mr-Aurevo-X", "GamingView", "other"), "Mr-Aurevo-X/GamingView-Releases");
+  assert.equal(releasesRepo("MrAurevo", "PluriView", "windows"), "MrAurevo/PluriView-Releases");
+  assert.equal(releasesRepo("MrAurevo", "PluriView", "linux"), "MrAurevo/PluriView-Linux");
+  assert.equal(releasesRepo("MrAurevo", "GamingView", "other"), "MrAurevo/GamingView-Releases");
 });
 
 test("seule la fenêtre desktop Linux est marquée pour un cadre rectangulaire", () => {

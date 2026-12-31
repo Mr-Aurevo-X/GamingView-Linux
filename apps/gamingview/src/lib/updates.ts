@@ -8,10 +8,10 @@ import { checksUpdatesByDefault, releasesRepo } from "@viewkit/core";
 
 // Installateurs Windows sur GamingView-Releases ; Flatpak sur GamingView-Linux
 // (sous Linux, la vérification est opt-in et le bouton n'ouvre que la page de release).
-const REPO = releasesRepo("Mr-Aurevo-X", "GamingView");
+const REPO = releasesRepo("MrAurevo", "GamingView");
 const RELEASES_REPO = `https://github.com/${REPO}`;
-// The repositories are moving from Mr-Aurevo-X to MrAurevo: both owners are accepted, by exact name
-// in any case. The page opened keeps the address above, which GitHub redirects.
+// The repositories moved from Mr-Aurevo-X to MrAurevo: both owners are accepted, by exact name
+// in any case. The page opened always uses the address above.
 const OWNERS = ["mr-aurevo-x", "mraurevo"];
 const DOWNLOAD_PATH = new RegExp(`^/([^/]+)/${REPO.split("/")[1]}/releases/download/(v?\\d+\\.\\d+\\.\\d+)/[^/]+$`);
 export const RELEASES_PAGE = `${RELEASES_REPO}/releases/latest`;

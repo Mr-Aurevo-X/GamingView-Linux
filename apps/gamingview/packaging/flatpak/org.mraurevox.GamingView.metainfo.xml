@@ -14,8 +14,8 @@
   <developer id="org.mraurevox">
     <name>Mr-Aurevo</name>
   </developer>
-  <url type="homepage">https://github.com/Mr-Aurevo-X/ViewKit</url>
-  <url type="vcs-browser">https://github.com/Mr-Aurevo-X/ViewKit</url>
+  <url type="homepage">https://github.com/MrAurevo/ViewKit</url>
+  <url type="vcs-browser">https://github.com/MrAurevo/ViewKit</url>
   <launchable type="desktop-id">org.mraurevox.GamingView.desktop</launchable>
   <provides>
     <binary>gamingview</binary>
@@ -25,6 +25,11 @@
     <color type="primary" scheme_preference="dark">#030304</color>
   </branding>
   <releases>
+    <release version="0.9.3" date="2027-01-01">
+      <description>
+        <p>Security: zbus updated to 5.19.2 (RUSTSEC-2026-0724). Links and the update check now use the MrAurevo addresses.</p>
+      </description>
+    </release>
     <release version="0.9.2" date="2026-12-27">
       <description>
         <p>Linux: the update check keeps working after the repository moves to the MrAurevo organisation. The title bar shows the app name and its version.</p>

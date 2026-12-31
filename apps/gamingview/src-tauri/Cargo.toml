@@ -1,11 +1,11 @@
 [package]
 name = "gamingview"
-version = "0.9.2"
+version = "0.9.3"
 description = "GamingView, journal local des jeux vidéo, de l'IA, de l'informatique et du matériel"
 authors = ["Mr-Aurevo-X"]
 license = "GPL-3.0-or-later"
-repository = "https://github.com/Mr-Aurevo-X/ViewKit"
-homepage = "https://github.com/Mr-Aurevo-X/GamingView-Releases"
+repository = "https://github.com/MrAurevo/ViewKit"
+homepage = "https://github.com/MrAurevo/GamingView-Releases"
 edition = "2021"
 rust-version = "1.92"
 

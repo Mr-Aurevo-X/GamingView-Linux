@@ -17,7 +17,7 @@ const MANIFEST = JSON.stringify({
   platforms: {
     "windows-x86_64": {
       signature: "",
-      url: "https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/download/v9.1.0/GamingView_9.1.0_x64-setup.exe",
+      url: "https://github.com/MrAurevo/GamingView-Releases/releases/download/v9.1.0/GamingView_9.1.0_x64-setup.exe",
     },
   },
 });
@@ -34,11 +34,11 @@ test("la version affichée suit package.json, tauri.conf.json et Cargo.toml", ()
 test("le manifeste donne la version et la page de publication", () => {
   const manifest = parseUpdateManifest(MANIFEST);
   assert.equal(manifest?.version, "9.1.0");
-  assert.equal(releasePageUrl(manifest?.url ?? null), "https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/tag/v9.1.0");
+  assert.equal(releasePageUrl(manifest?.url ?? null), "https://github.com/MrAurevo/GamingView-Releases/releases/tag/v9.1.0");
   assert.equal(releasePageUrl("http://github.com/a/b/releases/download/v1.0.0/x.exe"), RELEASES_PAGE);
   assert.equal(releasePageUrl("https://evil.example/a/b/releases/download/v1.0.0/x.exe"), RELEASES_PAGE);
   assert.equal(releasePageUrl("https://github.com/autre/depot/releases/download/v1.0.0/x.exe"), RELEASES_PAGE);
-  assert.equal(releasePageUrl("https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/download/v1.0.0%2F..%2F/x.exe"), RELEASES_PAGE);
+  assert.equal(releasePageUrl("https://github.com/MrAurevo/GamingView-Releases/releases/download/v1.0.0%2F..%2F/x.exe"), RELEASES_PAGE);
   assert.equal(parseUpdateManifest('{"version":"latest"}'), null);
   assert.equal(parseUpdateManifest("pas du json"), null);
 });
@@ -74,7 +74,7 @@ test("la barre de titre : nom puis version, sans MX ni Mr-Aurevo-X", () => {
 
 test("an installer moved to the new owner opens the right release page", () => {
   const file = (owner: string, host = "https://github.com") => `${host}/${owner}/GamingView-Releases/releases/download/v9.1.0/x.exe`;
-  const page = "https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/tag/v9.1.0";
+  const page = "https://github.com/MrAurevo/GamingView-Releases/releases/tag/v9.1.0";
   assert.equal(releasePageUrl(file("Mr-Aurevo-X")), page);
   assert.equal(releasePageUrl(file("MrAurevo")), page);
   for (const owner of ["mraurevo-x", "Mr-Aurevo", "evil/MrAurevo"]) assert.equal(releasePageUrl(file(owner)), RELEASES_PAGE, owner);

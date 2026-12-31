@@ -8,9 +8,9 @@ The license is the GNU General Public License, version 3 or later (`LICENSE`). T
 
 ## 1. License and official builds
 
-GamingView is free software under GPL-3.0-or-later. Source code: https://github.com/Mr-Aurevo-X/ViewKit (`apps/gamingview`).
+GamingView is free software under GPL-3.0-or-later. Source code: https://github.com/MrAurevo/ViewKit (`apps/gamingview`).
 
-Official binaries: the GitHub Releases of `Mr-Aurevo-X/GamingView-Releases`. On Linux, the only official format is the Flatpak `org.mraurevox.GamingView`, published on the GitHub Releases of `Mr-Aurevo-X/GamingView-Linux`. Versions 0.7.9 and earlier were published under the PolyForm Noncommercial License 1.0.0 and remain under that license.
+Official binaries: the GitHub Releases of `MrAurevo/GamingView-Releases`. On Linux, the only official format is the Flatpak `org.mraurevox.GamingView`, published on the GitHub Releases of `MrAurevo/GamingView-Linux`. Versions 0.7.9 and earlier were published under the PolyForm Noncommercial License 1.0.0 and remain under that license.
 
 Copies must keep the copyright notices, the source headers and the legal texts, as the GPL requires. Names and logos: see `TRADEMARK.md`.
 

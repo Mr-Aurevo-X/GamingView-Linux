@@ -8,7 +8,7 @@ import { defineView, validateViewConfig } from "../src/config.ts";
 const ok = {
   id: "pluriview",
   name: "PluriView",
-  releasesRepo: "Mr-Aurevo-X/PluriView-Releases",
+  releasesRepo: "MrAurevo/PluriView-Releases",
   defaultLocale: "fr",
 } as const;
 

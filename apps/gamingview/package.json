@@ -1,13 +1,13 @@
 {
   "name": "gamingview",
-  "version": "0.9.2",
+  "version": "0.9.3",
   "license": "GPL-3.0-or-later",
   "description": "Journal local des jeux vidéo, de l'IA, de l'informatique et du matériel.",
   "private": true,
   "author": "Mr-Aurevo-X (https://github.com/Mr-Aurevo-X)",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Mr-Aurevo-X/ViewKit.git",
+    "url": "https://github.com/MrAurevo/ViewKit.git",
     "directory": "apps/gamingview"
   },
   "type": "module",

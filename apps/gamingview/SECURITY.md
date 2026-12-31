@@ -11,10 +11,10 @@ Outbound network (when it happens):
 - Public RSS / Atom feeds listed in `src/lib/feeds.ts`
 - Translation of a foreign-language title or excerpt (`api.mymemory.translated.net`)
 - Price index and history (`raw.githubusercontent.com`, `pricedrift.com.au`)
-- Version check: reads `latest.json` from https://github.com/Mr-Aurevo-X/GamingView-Releases (can be turned off in Settings). Nothing is downloaded or installed by the app
+- Version check: reads `latest.json` from https://github.com/MrAurevo/GamingView-Releases (can be turned off in Settings). Nothing is downloaded or installed by the app
 - Article pages you open by clicking
 
-Official builds: only the Releases of **https://github.com/Mr-Aurevo-X/GamingView-Releases**. The source repository is private.  
+Official builds: only the Releases of **https://github.com/MrAurevo/GamingView-Releases**. The source repository is private.  
 Forks / modified copies are **not** covered by this policy.
 
 ## Périmètre (FR)
@@ -43,7 +43,7 @@ Builds officielles uniquement : Releases de GamingView-Releases. Le code source 
 ## Reporting / Signalement
 
 Prefer a **private GitHub Security Advisory** on the source repository:  
-https://github.com/Mr-Aurevo-X/ViewKit/security/advisories/new
+https://github.com/MrAurevo/ViewKit/security/advisories/new
 
 Do **not** open a public issue or pull request with exploit details.  
 This repo is a **read-only** distribution (`CONTRIBUTING.md`) — a private advisory is the **only** accepted security channel.

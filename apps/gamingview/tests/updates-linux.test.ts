@@ -11,7 +11,7 @@ Object.defineProperty(globalThis, "navigator", {
 });
 const { decideUpdate, defaultUpdateEvery, releasePageUrl, RELEASES_PAGE } = await import("../src/lib/updates");
 
-const REPO = "https://github.com/Mr-Aurevo-X/GamingView-Linux";
+const REPO = "https://github.com/MrAurevo/GamingView-Linux";
 const bundle = (owner: string, host = "https://github.com", repo = "GamingView-Linux") =>
   `${host}/${owner}/${repo}/releases/download/v9.1.0/org.mraurevox.GamingView-9.1.0.flatpak`;
 
@@ -21,7 +21,7 @@ test("Linux reads its own repository, opt-in", () => {
 });
 
 test("a release under either owner is announced with its own page", () => {
-  // The page keeps the old address, which GitHub redirects after the move.
+  // Both owners lead to the page at the current address.
   for (const owner of ["Mr-Aurevo-X", "MrAurevo", "mraurevo", "MR-AUREVO-X"]) {
     assert.equal(releasePageUrl(bundle(owner)), `${REPO}/releases/tag/v9.1.0`, owner);
     const body = JSON.stringify({ version: "9.1.0", platforms: { "linux-x86_64": { url: bundle(owner) } } });

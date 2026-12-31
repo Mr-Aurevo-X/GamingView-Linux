@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.3
+
+- **Sécurité** : mise à jour de `zbus` en 5.19.2 (RUSTSEC-2026-0724). Un message inhabituel d'un autre programme de la machine pouvait couper l'app du bus D-Bus.
+- **Linux** : les liens et la recherche de mise à jour utilisent maintenant les adresses `MrAurevo`.
+
 ## 0.9.2
 
 - **Linux** : la recherche de mise à jour continue de marcher après le passage du dépôt de `Mr-Aurevo-X` à `MrAurevo`.

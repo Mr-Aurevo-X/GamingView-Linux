@@ -6,14 +6,14 @@ Only the latest release of each app is supported:
 
 | App | Releases |
 |-----|----------|
-| PluriView | https://github.com/Mr-Aurevo-X/PluriView-Releases/releases/latest |
-| CryptoView | https://github.com/Mr-Aurevo-X/CryptoView-Releases/releases/latest |
-| GamingView | https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/latest |
+| PluriView | https://github.com/MrAurevo/PluriView-Releases/releases/latest |
+| CryptoView | https://github.com/MrAurevo/CryptoView-Releases/releases/latest |
+| GamingView | https://github.com/MrAurevo/GamingView-Releases/releases/latest |
 
 ## Reporting a vulnerability
 
 Report it privately through a GitHub Security Advisory:
-https://github.com/Mr-Aurevo-X/ViewKit/security/advisories/new
+https://github.com/MrAurevo/ViewKit/security/advisories/new
 
 Do **not** open a public issue or pull request with exploit details. Please include the app, its version, and the steps or file that trigger the problem.
 

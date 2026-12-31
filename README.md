@@ -27,8 +27,8 @@ The wire contract is described in [`apps/gamingview/schema/wire.schema.json`](ap
 Flatpak is the only Linux format (app ID `org.mraurevox.GamingView`, GNOME 51 runtime). Download `org.mraurevox.GamingView-<version>.flatpak` from the [latest release](https://github.com/MrAurevo/GamingView-Linux/releases/latest), check its SHA-256 against the release notes, and install it:
 
 ```bash
-sha256sum org.mraurevox.GamingView-0.9.2.flatpak
-flatpak install --user org.mraurevox.GamingView-0.9.2.flatpak
+sha256sum org.mraurevox.GamingView-0.9.3.flatpak
+flatpak install --user org.mraurevox.GamingView-0.9.3.flatpak
 flatpak run org.mraurevox.GamingView
 ```
 

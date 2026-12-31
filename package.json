@@ -1,11 +1,11 @@
 {
   "name": "gamingview-linux",
   "private": true,
-  "version": "0.9.2",
+  "version": "0.9.3",
   "license": "GPL-3.0-or-later",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Mr-Aurevo-X/GamingView-Linux.git"
+    "url": "https://github.com/MrAurevo/GamingView-Linux.git"
   },
   "type": "module",
   "workspaces": [

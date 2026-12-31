@@ -10,7 +10,7 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const REPO = "Mr-Aurevo-X/GamingView-Releases";
+const REPO = "MrAurevo/GamingView-Releases";
 
 const tag = process.env.RELEASE_TAG ?? `v${JSON.parse(readFileSync("package.json", "utf8")).version}`;
 if (!/^v\d+\.\d+\.\d+$/.test(tag)) {
